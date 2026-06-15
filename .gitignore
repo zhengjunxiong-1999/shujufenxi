@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+__pycache__/
+*.tsbuildinfo
+*.zip
+.env.local
+.DS_Store
+.netlify/
+*.png
+*.docx
+*.txt
